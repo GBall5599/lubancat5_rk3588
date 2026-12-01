@@ -1,0 +1,42 @@
+# Build outputs
+*.o
+*.a
+*.so
+*.so.*
+*.ko
+*.ko.cmd
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.order
+*.symvers
+.tmp_versions/
+*.dtbo
+*.dtb
+build/
+out/
+dist/
+
+# Compiled binaries in labs
+labs/**/hello_rk3588
+labs/**/app_*
+
+# Large images & archives (never commit SDK/images to git)
+*.img
+*.img.gz
+*.img.xz
+*.tar.gz
+*.tar.xz
+*.zip
+*.bin
+*.rknn
+*.onnx
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

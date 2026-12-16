@@ -64,7 +64,7 @@
 
 ### [坑 #006] 交叉编译程序上板报 `libc.so.6: version 'GLIBC_2.34' not found`（2026-12-09）
 - **环境**：宿主机 Ubuntu 22.04 (`aarch64-linux-gnu-gcc 11.4.0` + `libc6-dev-arm64-cross 2.35`)；目标板 LubanCat-5 V2 Debian 11 (`glibc 2.31`)
-- **现象**：在 Ubuntu 22.04 交叉编译 `labs/00-hello-cross` 后通过 NFS 在板端运行，报错：
+- **现象**：在 Ubuntu 22.04 交叉编译 `04_实验代码/00_交叉编译验证` 后通过 NFS 在板端运行，报错：
   ```text
   /mnt/nfs/hello_rk3588: /lib/aarch64-linux-gnu/libc.so.6: version `GLIBC_2.34' not found (required by /mnt/nfs/hello_rk3588)
   ```

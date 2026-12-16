@@ -18,7 +18,13 @@ build/
 out/
 dist/
 
+# Local downloaded cloud drive materials (large images/SDKs/PDFs, never commit)
+00_网盘资料/
+0_网盘资料/
+
 # Compiled binaries in labs
+04_实验代码/**/hello_rk3588
+04_实验代码/**/app_*
 labs/**/hello_rk3588
 labs/**/app_*
 

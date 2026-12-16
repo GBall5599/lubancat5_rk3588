@@ -26,4 +26,4 @@
   1. 采集线程：定时读取 `/sys/class/thermal/thermal_zone*/temp`（RK3588 CPU/GPU/NPU 温度）、CPU 频率、内存占用及一路 GPIO/I2C 状态。
   2. 网络线程：基于 `epoll` 提供 TCP/命令行协议接口，支持查询状态、远程控制 LED/PWM 风扇。
   3. 部署方式：CMake 交叉编译 + `systemd` 托管运行 + `gdbserver` 实测调试。
-- **代码目录**：后续放在 `labs/01-app/`。
+- **代码目录**：后续放在 `04_实验代码/01_现代应用实战/`。
